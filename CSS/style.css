@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* para o conteudo ficar dentro da caixa*/
+}
+
+main {
+    width: 100%;
+    max-width: 400px;
+}
+
+header {
+    background-color: #8484df;
+    color: #131333;
+    padding: 15px;
+    text-align: justify;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+section {
+    border: 2px solid #131333;
+    border-radius: 10px;
+}
+
+figure {
+    text-align: center;
+}
+
+figure img {
+    width: 390px;
+    height: 390px;
+    border-radius: 50%;/*para deixar a imagem redonda*/
+    border: 3px solid #131333;
+    object-fit: cover;
+    margin: 3px;
+}
+
+body {
+    background-color: #8484df;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content:center;
+    padding: 20px;
+}
+
+.card {
+    background-color: #43435E;
+    color: #8888B3;
+    border: 2px solid #131333;
+    border-radius: 10px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.info {
+    padding: 5px 20px;
+}
+
+.info ul {
+    list-style: none;
+}
+
+.info h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #131333;
+    padding-bottom: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+th, td {
+    border: 2px solid #131333;
+    text-align: center;
+    padding: 2px;
+}
+
+td {
+    text-align: right;
+}

@@ -1,0 +1,41 @@
+.tabuadas {
+    display: flex;
+    margin: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+    justify-content: center;
+    gap: 30px;
+    font-size: x-large;
+}
+
+.tabuada {
+    text-align: center;
+}
+
+header {
+    background-color: #364A5D;
+    color: #fff;
+    display: flex;
+    margin: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: center;
+    border: 2px solid #131333;
+}
+
+body {
+    background-color: #49657F;
+    color: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid #131333;
+    text-align: center;
+    margin: 3px;
+    padding: 3px;
+}
